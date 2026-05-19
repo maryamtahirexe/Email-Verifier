@@ -1,0 +1,8 @@
+python -m venv venv
+venv\Scripts\activate 
+pip install fastapi uvicorn python-dotenv aiosmtplib dnspython email-validator
+
+
+
+npm install axios
+python main.py
